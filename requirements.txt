@@ -1,0 +1,8 @@
+# Dependencias del proyecto
+# Instalar con: pip install -r requirements.txt
+
+python-dotenv
+pandas
+matplotlib
+fpdf2
+openai-whisper   # transcripción de audio/video a texto (corre localmente, sin API key)

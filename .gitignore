@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Configuraciones locales del editor (no relevantes para otros)
+.claude/
+
+# Archivos generados por el script (PDFs, gráficos)
+output/*.pdf
+output/charts/*.png
+
+# Transcripciones generadas (output del transcriptor, no código)
+transcriptions/*.txt
+
+# CSVs con datos reales del usuario (el sample SÍ va a Git)
+data/*.csv
+!data/sample_stream_data.csv

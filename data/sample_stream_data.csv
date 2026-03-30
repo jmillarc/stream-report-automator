@@ -1,0 +1,11 @@
+date,stream_title,duration_minutes,avg_viewers,peak_viewers,new_subscribers,chat_messages,clips_created,engagement_rate
+2024-01-15,Episode 1 - AI Revolution,180,850,1200,45,320,8,37.6
+2024-01-22,Episode 2 - Cloud Wars,195,920,1450,52,410,12,44.6
+2024-01-29,Episode 3 - Python for All,210,1100,1800,68,580,15,52.7
+2024-02-05,Episode 4 - AWS Deep Dive,175,980,1350,41,390,10,39.8
+2024-02-12,Episode 5 - Interview Special,240,1450,2200,95,720,22,49.7
+2024-02-19,Episode 6 - Gaming Tech,165,1200,1900,73,650,18,54.2
+2024-02-26,Episode 7 - Security Basics,185,870,1250,38,310,7,35.6
+2024-03-04,Episode 8 - Docker 101,200,1050,1600,58,480,14,45.7
+2024-03-11,Episode 9 - Live Coding,220,1350,2100,82,690,20,51.1
+2024-03-18,Episode 10 - Season Finale,250,1800,3200,120,950,35,52.8
